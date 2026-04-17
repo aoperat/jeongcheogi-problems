@@ -1,0 +1,32 @@
+- generic [ref=e58]:
+  - generic [ref=e59]:
+    - button "←" [ref=e60] [cursor=pointer]
+    - generic [ref=e61]:
+      - generic [ref=e62]: 1 / 130
+      - generic [ref=e63]: 📋 순서대로
+    - button "🌙" [ref=e64] [cursor=pointer]
+  - generic [ref=e67]:
+    - generic [ref=e69] [cursor=pointer]:
+      - button "카드 앞면. 탭하여 정답 보기" [ref=e70]:
+        - generic [ref=e71]:
+          - generic [ref=e72]: 문제 1
+          - button "☆" [ref=e73]
+        - paragraph [ref=e75]: 시제품을 끊임없이 제작하며 사이클을 반복하는 개발 방법론으로, 워터폴과 대조적이며, 소프트웨어 개발을 넘어 기업 경영 전반에서 사용되고 있다고객의 변화하는 요구사항과 환경 변화에 능동적인 이 소프트웨어 개발 방법론을 쓰시오.
+        - generic [ref=e76]: 탭하여 정답 보기 👆
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - generic [ref=e79]: 문제 1
+          - button "☆" [ref=e80]
+        - generic [ref=e81]: ✦ 정답
+        - paragraph [ref=e83]: "답 : 애자일(Agile)"
+        - generic [ref=e84]:
+          - generic [ref=e85]: 💡 핵심 개념
+          - generic [ref=e86]:
+            - generic [ref=e87]: 반복 개발(Iteration)
+            - generic [ref=e88]: 스프린트(Sprint)
+            - generic [ref=e89]: 고객 협업
+            - generic [ref=e90]: 애자일 선언문
+            - generic [ref=e91]: 스크럼(Scrum)
+          - generic [ref=e92]: 애자일(Agile)은 시제품을 반복적으로 제작하며 고객의 변화하는 요구사항에 능동적으로 대응하는 개발 방법론이다.
+          - button "자세한 설명 보기 →" [ref=e93]
+    - generic [ref=e94]: ← 오답 · ↑ 패스 · 정답 →

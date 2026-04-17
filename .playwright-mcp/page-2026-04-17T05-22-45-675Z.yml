@@ -1,0 +1,44 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: 정처기 실기
+      - generic [ref=e6]: 키워드 130문제
+    - button "테마 전환" [ref=e7] [cursor=pointer]: 🌙
+  - generic [ref=e9]:
+    - generic [ref=e10]:
+      - generic [ref=e11]:
+        - generic [ref=e12]: 전체 진도율
+        - generic [ref=e13]:
+          - generic [ref=e14]: "0"
+          - generic [ref=e15]: "%"
+      - generic [ref=e16]:
+        - generic [ref=e17]: "0"
+        - generic [ref=e18]: 완료 / 130
+    - generic [ref=e20]:
+      - generic [ref=e23]: 0 완료
+      - generic [ref=e26]: 0 학습중
+      - generic [ref=e29]: 130 미학습
+  - generic [ref=e30]: 학습 모드
+  - generic [ref=e31]:
+    - button "📋 순서대로 1번~130번" [ref=e32] [cursor=pointer]:
+      - generic [ref=e34]: 📋
+      - generic [ref=e35]: 순서대로
+      - generic [ref=e36]: 1번~130번
+    - button "🔀 랜덤 섞어서 풀기" [ref=e37] [cursor=pointer]:
+      - generic [ref=e39]: 🔀
+      - generic [ref=e40]: 랜덤
+      - generic [ref=e41]: 섞어서 풀기
+    - button "❌ 오답만 틀린 문제 재학습" [disabled] [ref=e42]:
+      - generic [ref=e44]: ❌
+      - generic [ref=e45]: 오답만
+      - generic [ref=e46]: 틀린 문제 재학습
+    - button "⭐ 북마크 중요 문제 모음" [disabled] [ref=e47]:
+      - generic [ref=e49]: ⭐
+      - generic [ref=e50]: 북마크
+      - generic [ref=e51]: 중요 문제 모음
+    - button "🧠 복습 · 망각 곡선 오늘 복습 예정 문제" [disabled] [ref=e52]:
+      - generic [ref=e54]: 🧠
+      - generic [ref=e55]:
+        - generic [ref=e56]: 복습 · 망각 곡선
+        - generic [ref=e57]: 오늘 복습 예정 문제
+  - button "📊 통계 보기" [ref=e58] [cursor=pointer]

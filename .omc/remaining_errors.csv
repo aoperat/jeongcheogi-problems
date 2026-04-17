@@ -1,0 +1,2 @@
+problem_id,field,error_type,current_value,issue_description,suggested_fix
+48,question,symbol,( )이 가질 수 있는,Missing space between ')' and '이' particle,( )이 가질 수 있는

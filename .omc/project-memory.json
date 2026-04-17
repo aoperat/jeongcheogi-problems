@@ -1,0 +1,132 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1776401609687,
+  "projectRoot": "/Users/ijonghwan/Documents/test",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "@playwright/test",
+        "version": "1.49.0",
+        "category": "testing"
+      }
+    ],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {
+      "test:e2e": "playwright test"
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "e2e": {
+      "path": "e2e",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1776401609665,
+      "keyFiles": [
+        "app.spec.js",
+        "scenarios.md"
+      ]
+    },
+    "images": {
+      "path": "images",
+      "purpose": null,
+      "fileCount": 9,
+      "lastAccessed": 1776401609666,
+      "keyFiles": [
+        "img_0001.png",
+        "img_0002.png",
+        "img_0003.png",
+        "img_0004.png",
+        "img_0005.png"
+      ]
+    },
+    "problems_output": {
+      "path": "problems_output",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1776401609669,
+      "keyFiles": [
+        "concepts.json",
+        "concepts_100_130.json",
+        "concepts_1_33.json",
+        "concepts_34_66.json",
+        "concepts_67_99.json"
+      ]
+    },
+    "test-results": {
+      "path": "test-results",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1776401609669,
+      "keyFiles": []
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "problems.json",
+      "accessCount": 56,
+      "lastAccessed": 1776432440874,
+      "type": "file"
+    },
+    {
+      "path": "index.html",
+      "accessCount": 27,
+      "lastAccessed": 1776430129541,
+      "type": "file"
+    },
+    {
+      "path": "apply_fixes.py",
+      "accessCount": 2,
+      "lastAccessed": 1776432404599,
+      "type": "file"
+    },
+    {
+      "path": "concepts.json",
+      "accessCount": 1,
+      "lastAccessed": 1776401725497,
+      "type": "file"
+    },
+    {
+      "path": "",
+      "accessCount": 1,
+      "lastAccessed": 1776429514969,
+      "type": "directory"
+    },
+    {
+      "path": "apply_fixes2.py",
+      "accessCount": 1,
+      "lastAccessed": 1776432461902,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

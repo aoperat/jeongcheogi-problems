@@ -1,0 +1,32 @@
+- generic [ref=e58]:
+  - generic [ref=e59]:
+    - button "←" [ref=e60] [cursor=pointer]
+    - generic [ref=e61]:
+      - generic [ref=e62]: 2 / 130
+      - generic [ref=e63]: 📋 순서대로
+    - button "🌙" [ref=e64] [cursor=pointer]
+  - generic [ref=e67]:
+    - generic [ref=e69] [cursor=pointer]:
+      - button "카드 앞면. 탭하여 정답 보기" [ref=e103]:
+        - generic [ref=e71]:
+          - generic [ref=e72]: 문제 2
+          - button "☆" [ref=e73]
+        - paragraph [ref=e104]: 소프트웨어 공학에서 리팩토링(Refactoring)을 하는 목적에 대해 간략히 서술하시오.
+        - generic [ref=e76]: 탭하여 정답 보기 👆
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - generic [ref=e79]: 문제 2
+          - button "☆" [ref=e80]
+        - generic [ref=e81]: ✦ 정답
+        - paragraph [ref=e105]: "답 : 리팩토링의 목적은 프로그램을 쉽게 이해하고 수정하여 빠르게 개발할 수 있도록 하기 위함이다."
+        - generic [ref=e84]:
+          - generic [ref=e85]: 💡 핵심 개념
+          - generic [ref=e86]:
+            - generic [ref=e106]: 코드 구조 개선
+            - generic [ref=e107]: 기능 변경 없음
+            - generic [ref=e108]: 가독성 향상
+            - generic [ref=e109]: 기술 부채 감소
+            - generic [ref=e110]: 단위 테스트
+          - generic [ref=e92]: 리팩토링(Refactoring)은 외부 동작을 변경하지 않고 코드 내부 구조를 개선하여 가독성과 유지보수성을 높이는 행위이다.
+          - button "자세한 설명 보기 →" [ref=e93]
+    - generic [ref=e94]: ← 오답 · ↑ 패스 · 정답 →
